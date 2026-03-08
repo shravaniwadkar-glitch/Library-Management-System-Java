@@ -1,0 +1,12 @@
+CREATE DATABASE librarydb;
+USE librarydb;
+CREATE TABLE books (
+    name VARCHAR(100) PRIMARY KEY,
+    price DOUBLE
+);
+CREATE TABLE issued_books (
+    bookName VARCHAR(100),
+    issueDate DATE
+);
+select*from books;
+select*from issued_books;
